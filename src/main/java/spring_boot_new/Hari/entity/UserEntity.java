@@ -51,5 +51,5 @@ public class UserEntity {
 		this.address = address;
 	}
 
-    // getters & setters
+    
 }
